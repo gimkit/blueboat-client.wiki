@@ -53,6 +53,9 @@ Called when there is an error joining or creating the room. Includes an argument
 room.onError.add((e) => console.log('Error with the room!', e))
 ```
 
+
+You can clear the listeners from any event by running `event.clear()` -- for example: `client.onLeave.clear()`
+
 ## Room Methods
 
 ### send
