@@ -6,6 +6,20 @@
 
 This is the Typescript/Javascript client-side library for connecting to a [Blueboat](https://github.com/gimkit/blueboat) server!
 
+### Install
+```bash
+
+yarn add blueboat-client
+```
+
+or
+
+```
+npm install blueboat-client --save
+```
+
+`blueboat-client` comes with Typescript definitions already so need to install those!
+
 
 ### Documentation
 * [Documentation Home (Client)](https://github.com/gimkit/blueboat-client/wiki)
