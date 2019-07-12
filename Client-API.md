@@ -68,3 +68,11 @@ const gameRoom = client.joinRoom('HdFGWWbgUOw')
 ```
 
 This method returns a `Room`
+
+## Client Values
+
+### id 
+Unique client ID -- remains the same across game sessions if using the same device & browser
+
+### sessionId
+Unique ID for this current game session -- changes on refresh or reconnect
