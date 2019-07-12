@@ -23,6 +23,8 @@ npm install blueboat-client --save
 
 ### Documentation
 * [Documentation Home (Client)](https://github.com/gimkit/blueboat-client/wiki)
+  * [Client API](https://github.com/gimkit/blueboat-client/wiki/Client-API)
+  * [Room API](https://github.com/gimkit/blueboat-client/wiki/Room-API)
 * [Documentation Home (Server)](https://github.com/gimkit/blueboat/wiki)
   * [Server API](https://github.com/gimkit/blueboat/wiki/Server-API)
   * [Room](https://github.com/gimkit/blueboat/wiki/Room)
