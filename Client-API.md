@@ -20,7 +20,7 @@ client.onConnect.add(() => console.log('Connected!'))
 Called when there is an error connecting to the server. Will pass in the error from socket.io
 
 ```typescript
-client.onConnectError.add(e => console.log('Error connecting, e)
+client.onConnectError.add(e => console.log('Error connecting, e))
 ```
 
 ### onDisconnect
